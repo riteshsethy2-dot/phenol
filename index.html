@@ -18,7 +18,7 @@
       --bg: #050a08;
       --surface: #0c1612;
       --surface-light: #13221c;
-      --border: rgba(255, 255, 255, 0.09);
+      --border: rgba(255, 255, 255, 0.1);
       --emerald: #10b981;
       --emerald-bright: #34d399;
       --teal: #2dd4bf;
@@ -36,6 +36,8 @@
     body {
       overflow-x: hidden;
       line-height: 1.6;
+      background-color: var(--bg);
+      color: var(--text-main);
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -74,7 +76,7 @@
     .nav-inner {
       max-width: 1160px;
       margin: 0 auto;
-      background: rgba(12, 22, 18, 0.85);
+      background: rgba(12, 22, 18, 0.88);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--border);
@@ -164,16 +166,11 @@
     .btn-secondary {
       padding: 15px 28px;
       font-size: 0.95rem;
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border);
       color: var(--text-main);
     }
 
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.1);
-    }
-
-    /* Layout Container */
     .container {
       max-width: 1160px;
       margin: 0 auto;
@@ -183,14 +180,14 @@
     /* Hero Section */
     .hero {
       position: relative;
-      padding: 120px 0 70px;
+      padding: 115px 0 65px;
       overflow: hidden;
     }
 
     .glow-orb {
       position: absolute;
-      width: 380px;
-      height: 380px;
+      width: 360px;
+      height: 360px;
       border-radius: 50%;
       background: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, rgba(5, 10, 8, 0) 70%);
       pointer-events: none;
@@ -205,7 +202,7 @@
       z-index: 1;
       display: grid;
       grid-template-columns: 1fr;
-      gap: 48px;
+      gap: 44px;
       align-items: center;
     }
 
@@ -231,7 +228,7 @@
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .pulse-dot {
@@ -243,10 +240,10 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.4rem, 6vw, 4.4rem);
+      font-size: clamp(2.3rem, 6vw, 4.3rem);
       font-weight: 800;
       letter-spacing: -0.02em;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .gradient-text {
@@ -257,16 +254,16 @@
 
     .hero p {
       color: var(--text-muted);
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       max-width: 540px;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 40px;
+      gap: 12px;
+      margin-bottom: 36px;
     }
 
     .hero-actions .btn svg {
@@ -278,14 +275,14 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
-      padding-top: 24px;
+      padding-top: 22px;
       border-top: 1px solid var(--border);
       max-width: 480px;
     }
 
     .stat-num {
       font-family: 'Syne', sans-serif;
-      font-size: 1.65rem;
+      font-size: 1.6rem;
       font-weight: 800;
       color: #ffffff;
     }
@@ -307,12 +304,12 @@
 
     .product-stage {
       width: 100%;
-      max-width: 360px;
+      max-width: 350px;
       background: linear-gradient(160deg, #10201a 0%, #070e0b 100%);
-      border: 1px solid rgba(52, 211, 153, 0.25);
+      border: 1px solid rgba(52, 211, 153, 0.28);
       border-radius: 28px;
       padding: 24px;
-      box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.8), 0 0 40px -10px rgba(16, 185, 129, 0.2);
+      box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.8), 0 0 40px -10px rgba(16, 185, 129, 0.22);
       transition: transform 0.25s ease-out;
       user-select: none;
     }
@@ -343,13 +340,13 @@
     .bottle-box {
       display: flex;
       justify-content: center;
-      padding: 12px 0 20px;
+      padding: 10px 0 18px;
       animation: floatBottle 5s ease-in-out infinite;
     }
 
     .bottle-box svg {
-      width: 155px;
-      height: 245px;
+      width: 150px;
+      height: 240px;
       filter: drop-shadow(0 20px 25px rgba(16, 185, 129, 0.35));
     }
 
@@ -359,7 +356,7 @@
     }
 
     .stage-bottom {
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 14px 16px;
@@ -390,11 +387,11 @@
 
     /* Section Headers */
     section {
-      padding: 72px 0;
+      padding: 64px 0;
     }
 
     .sec-head {
-      margin-bottom: 40px;
+      margin-bottom: 36px;
     }
 
     .sec-eyebrow {
@@ -408,7 +405,7 @@
     }
 
     .sec-title {
-      font-size: clamp(1.85rem, 4vw, 2.8rem);
+      font-size: clamp(1.8rem, 4vw, 2.75rem);
       font-weight: 800;
       color: #fff;
     }
@@ -449,3 +446,5 @@
       border: 1px solid var(--border);
       border-radius: 24px;
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
