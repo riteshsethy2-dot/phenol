@@ -37,3 +37,17 @@ for select to authenticated using (true);
 drop policy if exists "Admin can update orders" on public.orders;
 create policy "Admin can update orders" on public.orders
 for update to authenticated using (true) with check (true);
+
+-- Enable Realtime events for the admin dashboard.
+do $$
+begin
+  if not exists (
+    select 1
+    from pg_publication_tables
+    where pubname = 'supabase_realtime'
+      and schemaname = 'public'
+      and tablename = 'orders'
+  ) then
+    alter publication supabase_realtime add table public.orders;
+  end if;
+end $$;
