@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHENOL™ — Next-Gen Botanical & Clinical Floor Care</title>
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #060d0b;
+      --accent: #10b981;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-dark);
+      color: #f3f4f6;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+    h1, h2, h3, .brand-font {
+      font-family: 'Syne', sans-serif;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+    .glass-card {
+      background: linear-gradient(145deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.01) 100%);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .glass-card:hover {
+      border-color: rgba(16, 185, 129, 0.45);
+      box-shadow: 0 20px 40px -15px rgba(16, 185, 129, 0.2);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-14px) rotate(1.5deg); }
+    }
+    .float-slow {
+      animation: float 5.5s ease-in-out infinite;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .touch-btn:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-black">
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-emerald-400 via-teal-300 to-lime-400 z-50 transition-all duration-75" style="width: 0%;"></div>
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full z-40 transition-all duration-300" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
+      <div class="glass rounded-2xl px-5 py-3.5 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center shadow-lg shadow-emerald-500/30">
+            <svg class="w-5 h-5 text-black" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18c-3.5 3.5-6 7.5-6 11a6 6 0 0012 0c0-3.5-2.5-7.5-6-11z"/>
+            </svg>
+          </div>
+          <span class="brand-font text-xl font-extrabold tracking-wider text-white">PHENOL<span class="text-emerald-400">.</span></span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+          <a href="#variants" class="hover:text-emerald-400 transition">Formulas</a>
+          <a href="#science" class="hover:text-emerald-400 transition">99.9% Shield</a>
+          <a href="#founders" class="hover:text-emerald-400 transition">Leadership</a>
+        </nav>
+
+        <a href="#order" class="touch-btn px-4 py-2 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-black font-bold text-sm transition shadow-lg shadow-emerald-500/20">
+          Get Sample
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+    <div class="absolute top-1/4 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-[130px] pointer-events-none"></div>
+    <div class="absolute bottom-10 -right-24 w-96 h-96 bg-teal-500/20 rounded-full blur-[130px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-emerald-300 text-xs font-semibold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            Reinventing Home & Clinical Hygiene
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold leading-[1.08] tracking-tight text-white">
+            Pure Floor Power. <br/>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-lime-300">
+              Meet PHENOL.
+            </span>
+          </h1>
+
+          <p class="text-gray-300 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            Engineered to eliminate 99.9% of hospital-grade germs while leaving behind crisp botanical aromatics—zero harsh chemical fumes, safe for kids &amp; pets.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#variants" class="touch-btn w-full sm:w-auto px-7 py-4 rounded-2xl bg-emerald-400 hover:bg-emerald-300 text-black font-bold text-base transition flex items-center justify-center gap-2 shadow-xl shadow-emerald-500/25">
+              Explore PHENOL Range
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#founders" class="touch-btn w-full sm:w-auto px-7 py-4 rounded-2xl glass hover:bg-white/10 text-white font-semibold text-base transition text-center">
+              Our Startup Story
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="brand-font text-2xl sm:text-3xl font-extrabold text-white">99.9%</p>
+              <p class="text-xs text-gray-400">Germ Kill Rate</p>
+            </div>
+            <div>
+              <p class="brand-font text-2xl sm:text-3xl font-extrabold text-emerald-400">24 Hr</p>
+              <p class="text-xs text-gray-400">Fresh Aroma Lock</p>
+            </div>
+            <div>
+              <p class="brand-font text-2xl sm:text-3xl font-extrabold text-white">100%</p>
+              <p class="text-xs text-gray-400">Streak-Free Shine</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Product Showcase -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div id="tilt-card" class="relative w-full max-w-sm aspect-[4/5] rounded-3xl glass-card p-6 flex flex-col items-center justify-between overflow-hidden cursor-pointer select-none">
+            <img 
+              src="https://unsplash.com" 
+              alt="Spotless modern floor" 
+              class="absolute inset-0 w-full h-full object-cover opacity-25 mix-blend-luminosity pointer-events-none"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#060d0b] via-transparent to-emerald-950/40 pointer-events-none"></div>
+
+            <div class="relative z-10 w-full flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-emerald-400/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold">CONCENTRATE 5X</span>
+              <span class="text-xs text-gray-300 font-medium">1000 ml</span>
+            </div>
+
+            <!-- Custom SVG PHENOL Bottle -->
+            <div class="relative z-10 my-auto float-slow">
+              <svg width="170" height="270" viewBox="0 0 200 320" fill="none" xmlns="http://w3.org" class="drop-shadow-[0_25px_35px_rgba(16,185,129,0.45)]">
+                <rect x="76" y="14" width="48" height="28" rx="6" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+                <rect x="82" y="8" width="36" height="8" rx="3" fill="#10b981"/>
+                <path d="M80 42H120L132 74H68L80 42Z" fill="#047857"/>
+                <rect x="44" y="72" width="112" height="226" rx="28" fill="url(#bottleGrad)" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+                <rect x="56" y="86" width="14" height="195" rx="7" fill="white" fill-opacity="0.18"/>
+                <rect x="52" y="118" width="96" height="135" rx="14" fill="#050b09" stroke="#10b981" stroke-width="1.5"/>
+                <circle cx="100" cy="146" r="14" fill="#10b981" fill-opacity="0.2"/>
+                <path d="M100 137C100 137 93 144 93 149C93 152.866 96.134 156 100 156C103.866 156 107 152.866 107 149C107 144 100 137 100 137Z" fill="#34d399"/>
+                <text x="100" y="182" text-anchor="middle" fill="white" font-family="Syne, sans-serif" font-weight="800" font-size="18" letter-spacing="2">PHENOL</text>
+                <text x="100" y="198" text-anchor="middle" fill="#6ee7b7" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="8" letter-spacing="1.5">PINE &amp; NEEM SHIELD</text>
+                <rect x="64" y="214" width="72" height="20" rx="10" fill="#10b981"/>
